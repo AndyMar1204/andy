@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andema Josué (Andy) — Développeur Full-Stack Web & Mobile</title>
+  <meta name="description" content="Portfolio d'Andema Josué (Andy), développeur Full-Stack Web & Mobile basé à Bukavu (RDC). Angular, Ionic, Capacitor, Spring Boot, MySQL et WordPress.">
+  <meta name="author" content="Andema Josué">
+
+  <!-- Open Graph / Réseaux sociaux -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Andema Josué (Andy) — Full-Stack Web & Mobile Developer">
+  <meta property="og:description" content="Angular, Ionic, Spring Boot, WordPress. Projets santé, gestion, temps réel et plateformes web livrées depuis Bukavu, RDC.">
+  <meta property="og:locale" content="fr_FR">
+
+  <!-- Polices Google Fonts : Fraunces (titres éditoriaux) + Plus Jakarta Sans (corps lisible) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Applique le thème sauvegardé ou la préférence système avant le rendu (évite le flash)
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme-andy');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- En-tête minimaliste avec fil tricolore congolais subtil -->
+  <header class="site-header" id="top">
+    <div class="tricolor-bar" aria-hidden="true">
+      <span class="tc-blue"></span>
+      <span class="tc-yellow"></span>
+      <span class="tc-red"></span>
+    </div>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Retour en haut — Andema Josué">
+        Andema Josué<span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#a-propos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Changer le thème clair ou sombre" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label">Thème</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- ACCUEIL -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-location">Bukavu, Sud-Kivu, RDC · Disponible immédiatement</p>
+          <h1 id="hero-title">Andema Josué <span class="hero-alias">(Andy)</span></h1>
+          <p class="hero-role">Full-Stack Web &amp; Mobile Developer — Angular, Ionic, Spring Boot</p>
+          <p class="hero-lead">
+            Je conçois des applications web et mobiles fiables, de l’API REST sécurisée à l’interface utilisateur.
+            Quatre sites livrés, six commandes honorées et des délais toujours respectés.
+          </p>
+          <div class="hero-cta">
+            <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+            <a href="CV.pdf" class="btn btn-secondary" download>Télécharger mon CV</a>
+          </div>
+        </div>
+
+        <!-- Élément mémorable unique : ligne d'horizon stylisée du lac Kivu -->
+        <aside class="kivu-horizon" aria-label="Repères clés">
+          <svg class="kivu-wave" viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M0 84 C60 64, 120 100, 180 78 C240 56, 300 88, 360 68" stroke="currentColor" stroke-width="2" />
+            <path d="M0 98 C70 82, 130 112, 200 92 C260 76, 310 100, 360 88" stroke="var(--accent-yellow)" stroke-width="2" />
+            <circle cx="292" cy="34" r="10" fill="var(--accent-yellow)" />
+            <line x1="20" y1="112" x2="110" y2="112" stroke="var(--accent-red)" stroke-width="2.5" />
+          </svg>
+          <dl class="metrics-list">
+            <div>
+              <dt>4</dt>
+              <dd>sites livrés</dd>
+            </div>
+            <div>
+              <dt>6</dt>
+              <dd>commandes reçues</dd>
+            </div>
+            <div>
+              <dt>100%</dt>
+              <dd>délais respectés</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section class="section" id="a-propos" aria-labelledby="about-title">
+      <div class="container section-grid-2">
+        <div>
+          <h2 id="about-title">À propos</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Titulaire d’une licence en informatique appliquée (option Conception et Programmation) obtenue à l’ISTA Kinshasa en 2021, je travaille en tant que développeur Full-Stack Web &amp; Mobile basé à Bukavu, avec une disponibilité immédiate et une ouverture aux déplacements.
+          </p>
+          <p>
+            Mon quotidien couvre l’ensemble du cycle de vie logiciel : architecture back-end en <strong>Spring Boot</strong>, interfaces modernes en <strong>Angular</strong> et <strong>Ionic/Capacitor</strong>, déploiement de sites <strong>WordPress/WooCommerce</strong> et intégration d’API sécurisées (JWT, Google Sign-In, WebSocket).
+          </p>
+          <p class="langs-line">
+            <strong>Langues :</strong> Français et Swahili maîtrisés (visio possible) · Anglais conversationnel · Lingala parlé.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section class="section section-alt" id="competences" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="skills-title">Compétences</h2>
+          <p class="section-desc">Des outils choisis pour livrer des applications maintenables et adaptées aux besoins réels.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Front-end &amp; Mobile</h3>
+            <ul>
+              <li>Angular (composants standalone, guards)</li>
+              <li>Ionic &amp; Capacitor <span>(intermédiaire)</span></li>
+              <li>JavaScript, HTML5, CSS3</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Back-end &amp; API</h3>
+            <ul>
+              <li>Spring Boot <span>(avancé)</span>, Java 17</li>
+              <li>API REST, intégration d’API, Swagger</li>
+              <li>JWT, Spring Security, Google Sign-In</li>
+              <li>WebSocket / STOMP (temps réel)</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Données &amp; Bases</h3>
+            <ul>
+              <li>MySQL</li>
+              <li>Firebase / Firestore</li>
+              <li>Excel, KoboToolbox, Power BI <span>(bases)</span></li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Outils &amp; CMS</h3>
+            <ul>
+              <li>Git, Docker</li>
+              <li>WordPress &amp; WooCommerce</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section" id="projets" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="projects-title">Projets</h2>
+          <p class="section-desc">Trois études de cas principales suivies de réalisations complémentaires. Cliquez sur une miniature pour changer l’aperçu, puis sur l’image principale pour l’agrandir.</p>
+        </div>
+
+        <div class="projects-list">
+          <!-- Projet 1 : 360Diagnostics (Étude de cas) -->
+          <article class="project-row" data-project>
+            <div class="project-media">
+              <button type="button" class="main-img-btn" aria-label="Agrandir l’image de 360Diagnostics">
+                <img src="IMG/360diagnostics-1.svg" alt="360Diagnostics — Page d'accueil" class="project-main-img">
+              </button>
+              <div class="thumb-row" role="group" aria-label="Miniatures de 360Diagnostics">
+                <button type="button" class="thumb-btn is-active" data-full="IMG/360diagnostics-1.svg" data-alt="360Diagnostics — Page d'accueil">
+                  <img src="IMG/360diagnostics-1.svg" alt="Accueil 360Diagnostics">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/360diagnostics-2.svg" data-alt="360Diagnostics — Catalogue produits">
+                  <img src="IMG/360diagnostics-2.svg" alt="Catalogue 360Diagnostics">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/360diagnostics-3.svg" data-alt="360Diagnostics — Back-office & SEO">
+                  <img src="IMG/360diagnostics-3.svg" alt="Administration 360Diagnostics">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/360diagnostics-4.svg" data-alt="360Diagnostics — Version mobile">
+                  <img src="IMG/360diagnostics-4.svg" alt="Version mobile 360Diagnostics">
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-kind">Étude de cas · Santé</p>
+              <h3>360Diagnostics</h3>
+              <p class="project-context">Site vitrine WordPress dans le secteur de la santé, actuellement en ligne. Mon rôle : conception, intégration, configuration et mise en production.</p>
+              <ul class="project-points">
+                <li>Structuration claire des contenus et services médicaux</li>
+                <li>Interface responsive optimisée pour la consultation mobile</li>
+                <li>Référencement naturel de base et gestion autonome du site</li>
+              </ul>
+              <p class="project-stack"><strong>Stack :</strong> WordPress, WooCommerce, HTML/CSS, SEO</p>
+              <div class="project-links">
+                <a href="https://360diagnostics.eu" target="_blank" rel="noopener noreferrer" class="text-link">Visiter 360diagnostics.eu →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 2 : Medicab (Étude de cas) -->
+          <article class="project-row project-row--reverse" data-project>
+            <div class="project-media">
+              <button type="button" class="main-img-btn" aria-label="Agrandir l’image de Medicab">
+                <img src="IMG/medicab-1.svg" alt="Medicab — Application mobile Capacitor" class="project-main-img">
+              </button>
+              <div class="thumb-row" role="group" aria-label="Miniatures de Medicab">
+                <button type="button" class="thumb-btn is-active" data-full="IMG/medicab-1.svg" data-alt="Medicab — Application mobile Capacitor">
+                  <img src="IMG/medicab-1.svg" alt="Mobile Medicab">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/medicab-2.svg" data-alt="Medicab — Interface web Angular">
+                  <img src="IMG/medicab-2.svg" alt="Web Medicab">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/medicab-3.svg" data-alt="Medicab — Suivi & planning">
+                  <img src="IMG/medicab-3.svg" alt="Planning Medicab">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/medicab-4.svg" data-alt="Medicab — API Spring Boot">
+                  <img src="IMG/medicab-4.svg" alt="API Medicab">
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-kind">Étude de cas · Web &amp; Mobile</p>
+              <h3>Medicab</h3>
+              <p class="project-context">Application santé réalisée en autonomie complète. Mon rôle : architecture back-end, développement front-end web/mobile et packaging Capacitor.</p>
+              <ul class="project-points">
+                <li>Base de code unique déployée sur le web et en mobile via Capacitor</li>
+                <li>API REST dédiée en Spring Boot pour la logique métier</li>
+                <li>Parcours pensé pour une prise en main rapide sur smartphone</li>
+              </ul>
+              <p class="project-stack"><strong>Stack :</strong> Angular, Ionic, Capacitor, Spring Boot, MySQL</p>
+              <div class="project-links">
+                <span class="private-badge">Code privé — démo sur demande</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 3 : Uwezo Afrika (Étude de cas) -->
+          <article class="project-row" data-project>
+            <div class="project-media">
+              <button type="button" class="main-img-btn" aria-label="Agrandir l’image d’Uwezo Afrika">
+                <img src="IMG/uwezo-afrika-1.svg" alt="Uwezo Afrika — Portail & actualités" class="project-main-img">
+              </button>
+              <div class="thumb-row" role="group" aria-label="Miniatures d’Uwezo Afrika">
+                <button type="button" class="thumb-btn is-active" data-full="IMG/uwezo-afrika-1.svg" data-alt="Uwezo Afrika — Portail & actualités">
+                  <img src="IMG/uwezo-afrika-1.svg" alt="Portail Uwezo Afrika">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/uwezo-afrika-2.svg" data-alt="Uwezo Afrika — Programmes & actions">
+                  <img src="IMG/uwezo-afrika-2.svg" alt="Programmes Uwezo Afrika">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/uwezo-afrika-3.svg" data-alt="Uwezo Afrika — Lecture mobile">
+                  <img src="IMG/uwezo-afrika-3.svg" alt="Mobile Uwezo Afrika">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/uwezo-afrika-4.svg" data-alt="Uwezo Afrika — Gestion éditoriale">
+                  <img src="IMG/uwezo-afrika-4.svg" alt="Administration Uwezo Afrika">
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-kind">Étude de cas · Webmastering</p>
+              <h3>Uwezo Afrika</h3>
+              <p class="project-context">Site web créé récemment pour Uwezo Afrika Initiative, où j’assure le rôle de webmaster et la communication digitale depuis 2019.</p>
+              <ul class="project-points">
+                <li>Mise en avant claire des programmes, articles et actualités</li>
+                <li>Personnalisation complète de l’identité visuelle et du thème</li>
+                <li>Administration facilitée pour la publication régulière</li>
+              </ul>
+              <p class="project-stack"><strong>Stack :</strong> WordPress, HTML/CSS, gestion éditoriale</p>
+              <div class="project-links">
+                <a href="https://uwezoafrika.org" target="_blank" rel="noopener noreferrer" class="text-link">Visiter uwezoafrika.org →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 4 : Immo CD -->
+          <article class="project-row project-row--reverse" data-project>
+            <div class="project-media">
+              <button type="button" class="main-img-btn" aria-label="Agrandir l’image d’Immo CD">
+                <img src="IMG/immo-cd-1.svg" alt="Immo CD — Liste des biens" class="project-main-img">
+              </button>
+              <div class="thumb-row" role="group" aria-label="Miniatures d’Immo CD">
+                <button type="button" class="thumb-btn is-active" data-full="IMG/immo-cd-1.svg" data-alt="Immo CD — Liste des biens">
+                  <img src="IMG/immo-cd-1.svg" alt="Liste des biens Immo CD">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/immo-cd-2.svg" data-alt="Immo CD — Fiche détaillée">
+                  <img src="IMG/immo-cd-2.svg" alt="Fiche bien Immo CD">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/immo-cd-3.svg" data-alt="Immo CD — Recherche mobile">
+                  <img src="IMG/immo-cd-3.svg" alt="Mobile Immo CD">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/immo-cd-4.svg" data-alt="Immo CD — Espace gestion">
+                  <img src="IMG/immo-cd-4.svg" alt="Gestion Immo CD">
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-kind">Projet personnel</p>
+              <h3>Immo CD</h3>
+              <p class="project-context">Plateforme immobilière développée de bout en bout. Mon rôle : conception du modèle de données, API REST et interface Angular.</p>
+              <ul class="project-points">
+                <li>Publication et consultation structurée d’annonces immobilières</li>
+                <li>Séparation claire entre front-end Angular et API Spring Boot</li>
+              </ul>
+              <p class="project-stack"><strong>Stack :</strong> Spring Boot, Angular, MySQL</p>
+              <div class="project-links">
+                <span class="private-badge">Dépôt à confirmer / privé</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 5 : G Stock -->
+          <article class="project-row" data-project>
+            <div class="project-media">
+              <button type="button" class="main-img-btn" aria-label="Agrandir l’image de G Stock">
+                <img src="IMG/g-stock-1.svg" alt="G Stock — Tableau de bord ventes" class="project-main-img">
+              </button>
+              <div class="thumb-row" role="group" aria-label="Miniatures de G Stock">
+                <button type="button" class="thumb-btn is-active" data-full="IMG/g-stock-1.svg" data-alt="G Stock — Tableau de bord ventes">
+                  <img src="IMG/g-stock-1.svg" alt="Dashboard G Stock">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/g-stock-2.svg" data-alt="G Stock — Gestion des stocks">
+                  <img src="IMG/g-stock-2.svg" alt="Stocks G Stock">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/g-stock-3.svg" data-alt="G Stock — Alertes & inventaire">
+                  <img src="IMG/g-stock-3.svg" alt="Alertes G Stock">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/g-stock-4.svg" data-alt="G Stock — Endpoints REST">
+                  <img src="IMG/g-stock-4.svg" alt="API G Stock">
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-kind">Commande client</p>
+              <h3>G Stock</h3>
+              <p class="project-context">Application de gestion de magasin conçue pour un client. Mon rôle : recueil des besoins, développement back-end et interface de gestion.</p>
+              <ul class="project-points">
+                <li>Suivi des entrées, sorties et niveaux de stock en magasin</li>
+                <li>Interface orientée efficacité quotidienne pour les ventes</li>
+              </ul>
+              <p class="project-stack"><strong>Stack :</strong> Spring Boot, Angular, MySQL</p>
+              <div class="project-links">
+                <span class="private-badge">Code privé</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 6 : Gestion d'utilisateurs -->
+          <article class="project-row project-row--reverse" data-project>
+            <div class="project-media">
+              <button type="button" class="main-img-btn" aria-label="Agrandir l’image de Gestion d’utilisateurs">
+                <img src="IMG/gestion-utilisateurs-1.svg" alt="Gestion d'utilisateurs — Administration RBAC" class="project-main-img">
+              </button>
+              <div class="thumb-row" role="group" aria-label="Miniatures de Gestion d’utilisateurs">
+                <button type="button" class="thumb-btn is-active" data-full="IMG/gestion-utilisateurs-1.svg" data-alt="Gestion d'utilisateurs — Administration RBAC">
+                  <img src="IMG/gestion-utilisateurs-1.svg" alt="RBAC">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/gestion-utilisateurs-2.svg" data-alt="Gestion d'utilisateurs — Authentification JWT">
+                  <img src="IMG/gestion-utilisateurs-2.svg" alt="JWT">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/gestion-utilisateurs-3.svg" data-alt="Gestion d'utilisateurs — Connexion Google Sign-In">
+                  <img src="IMG/gestion-utilisateurs-3.svg" alt="Google Sign-In">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/gestion-utilisateurs-4.svg" data-alt="Gestion d'utilisateurs — Guards par rôle">
+                  <img src="IMG/gestion-utilisateurs-4.svg" alt="Guards Angular">
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-kind">Architecture &amp; Sécurité</p>
+              <h3>Gestion d’utilisateurs</h3>
+              <p class="project-context">Module complet d’authentification et d’autorisation réutilisable pour des applications d’entreprise. Mon rôle : conception full-stack.</p>
+              <ul class="project-points">
+                <li>Authentification JWT combinée à Google Sign-In</li>
+                <li>Contrôle d’accès par rôles (ADMIN, MANAGER, USER)</li>
+                <li>Protection des routes Angular par guards dédiés</li>
+              </ul>
+              <p class="project-stack"><strong>Stack :</strong> Spring Boot 3, Java 17, Angular 17+ (standalone), MySQL, JWT, Google Sign-In</p>
+              <div class="project-links">
+                <a href="https://github.com/andymar1204" target="_blank" rel="noopener noreferrer" class="text-link">Voir GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 7 : Chat API -->
+          <article class="project-row" data-project>
+            <div class="project-media">
+              <button type="button" class="main-img-btn" aria-label="Agrandir l’image de Chat API">
+                <img src="IMG/chat-api-1.svg" alt="Chat API — Documentation Swagger" class="project-main-img">
+              </button>
+              <div class="thumb-row" role="group" aria-label="Miniatures de Chat API">
+                <button type="button" class="thumb-btn is-active" data-full="IMG/chat-api-1.svg" data-alt="Chat API — Documentation Swagger">
+                  <img src="IMG/chat-api-1.svg" alt="Swagger Chat API">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/chat-api-2.svg" data-alt="Chat API — Messagerie WebSocket/STOMP">
+                  <img src="IMG/chat-api-2.svg" alt="WebSocket STOMP">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/chat-api-3.svg" data-alt="Chat API — Sécurité Spring Security">
+                  <img src="IMG/chat-api-3.svg" alt="Spring Security">
+                </button>
+                <button type="button" class="thumb-btn" data-full="IMG/chat-api-4.svg" data-alt="Chat API — Modèle MySQL & flux">
+                  <img src="IMG/chat-api-4.svg" alt="MySQL Chat API">
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-kind">API Temps Réel</p>
+              <h3>Chat API</h3>
+              <p class="project-context">API de réseau social et de messagerie en temps réel. Mon rôle : architecture back-end, sécurisation et documentation interactive.</p>
+              <ul class="project-points">
+                <li>Échanges instantanés via WebSocket et protocole STOMP</li>
+                <li>Sécurisation par Spring Security, JWT et Google Sign-In</li>
+                <li>Documentation OpenAPI / Swagger prête pour les clients front-end</li>
+              </ul>
+              <p class="project-stack"><strong>Stack :</strong> Spring Boot 3.5, Java 17, WebSocket/STOMP, JWT, Google Sign-In, Spring Security, MySQL, Swagger</p>
+              <div class="project-links">
+                <a href="https://github.com/andymar1204" target="_blank" rel="noopener noreferrer" class="text-link">Voir GitHub →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARCOURS (Frise chronologique) -->
+    <section class="section section-alt" id="parcours" aria-labelledby="timeline-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="timeline-title">Parcours</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-date">Depuis 2019</span>
+            <div class="timeline-content">
+              <h3>Webmaster &amp; Communication — Uwezo Afrika Initiative</h3>
+              <p>Création, administration du site web et suivi de la communication digitale de l’initiative.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-date">Depuis 2018</span>
+            <div class="timeline-content">
+              <h3>Développeur Full-Stack Freelance</h3>
+              <p>Conception d’applications web et mobiles pour des clients, notamment dans le secteur de la santé (360Diagnostics, Medicab) et la gestion de stock (G Stock).</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-date">2019 – 2023</span>
+            <div class="timeline-content">
+              <h3>Développeur WordPress — SYG-Consulting</h3>
+              <p>Réalisation, personnalisation et maintenance de sites web sous WordPress.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-date">2021</span>
+            <div class="timeline-content">
+              <h3>Licence en informatique appliquée — ISTA Kinshasa</h3>
+              <p>Option Conception et Programmation.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <h2 id="contact-title">Me contacter</h2>
+          <p>Un poste, une mission freelance ou un besoin en développement web et mobile ? Écrivez-moi directement ou utilisez le formulaire.</p>
+
+          <ul class="contact-list">
+            <li>
+              <strong>Email :</strong>
+              <a href="mailto:josueandy5@gmail.com">josueandy5@gmail.com</a>
+            </li>
+            <li>
+              <strong>WhatsApp :</strong>
+              <a href="https://wa.me/243970634739" target="_blank" rel="noopener noreferrer">+243 970 634 739</a>
+            </li>
+            <li>
+              <strong>GitHub :</strong>
+              <a href="https://github.com/andymar1204" target="_blank" rel="noopener noreferrer">github.com/andymar1204</a>
+            </li>
+            <li>
+              <strong>LinkedIn :</strong>
+              <a href="https://www.linkedin.com/in/andy-josu%C3%A9-515739196" target="_blank" rel="noopener noreferrer">linkedin.com/in/andy-josué-515739196</a>
+            </li>
+            <li>
+              <strong>CV :</strong>
+              <a href="CV.pdf" download>Télécharger CV.pdf</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Formulaire prêt pour mailto: (et compatible Formspree via data-formspree) -->
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" required>
+            <span class="field-error" id="err-nom" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Adresse email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <span class="field-error" id="err-email" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="sujet">Sujet</label>
+            <input type="text" id="sujet" name="sujet" placeholder="Ex. Mission Angular / Spring Boot" required>
+            <span class="field-error" id="err-sujet" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="field-error" id="err-message" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Envoyer le message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Andema Josué (Andy) — Bukavu, RDC.</p>
+      <a href="#top">Haut de page ↑</a>
+    </div>
+  </footer>
+
+  <!-- Modale native <dialog> pour agrandir les images des projets -->
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fermer l’aperçu">✕</button>
+      <img src="" alt="" id="lightbox-img">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
