@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andymar1204.github.io/andy/sitemap.xml

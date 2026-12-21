@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="School Management preview placeholder">
+  <rect width="800" height="520" fill="#15161a"/>
+  <g fill="none" stroke="#2b2d33"><path d="M0 130h800M0 260h800M0 390h800M200 0v520M400 0v520M600 0v520"/></g>
+  <circle cx="400" cy="210" r="8" fill="#f5a524"/>
+  <text x="400" y="285" text-anchor="middle" font-family="Sora, Inter, Arial, sans-serif" font-size="44" font-weight="600" fill="#ededea">School Management</text>
+  <text x="400" y="325" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="16" fill="#a3a39c">Screenshots coming soon</text>
+</svg>

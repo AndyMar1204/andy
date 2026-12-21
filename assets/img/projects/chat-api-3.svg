@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Chat API — Spring Security">
+  <rect width="800" height="520" fill="#E8F1F8"/>
+  
+        <rect x="44" y="42" width="712" height="416" rx="12" fill="#0B1623" stroke="#1E3A5F" stroke-width="2"/>
+        <rect x="44" y="42" width="712" height="38" rx="12" fill="#112236"/>
+        <circle cx="72" cy="61" r="6" fill="#CE1126"/>
+        <circle cx="94" cy="61" r="6" fill="#F4C430"/>
+        <circle cx="116" cy="61" r="6" fill="#0077B6"/>
+        <rect x="148" y="54" width="220" height="14" rx="4" fill="#1E3A5F"/>
+        <rect x="74" y="108" width="66" height="24" rx="4" fill="#0077B6"/>
+        <text x="107" y="124" font-family="monospace" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="bold">POST</text>
+        <rect x="152" y="108" width="570" height="24" rx="4" fill="#162A42"/>
+        <text x="166" y="124" font-family="monospace" font-size="12" fill="#E2E8F0">/api/v1/auth/login — JWT + Google Sign-In</text>
+        <rect x="74" y="148" width="66" height="24" rx="4" fill="#F4C430"/>
+        <text x="107" y="164" font-family="monospace" font-size="11" fill="#0B1623" text-anchor="middle" font-weight="bold">GET</text>
+        <rect x="152" y="148" width="570" height="24" rx="4" fill="#162A42"/>
+        <text x="166" y="164" font-family="monospace" font-size="12" fill="#E2E8F0">/api/v1/resources — Secured (RBAC Guards)</text>
+        <rect x="74" y="188" width="66" height="24" rx="4" fill="#CE1126"/>
+        <text x="107" y="204" font-family="monospace" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="bold">WS</text>
+        <rect x="152" y="188" width="570" height="24" rx="4" fill="#162A42"/>
+        <text x="166" y="204" font-family="monospace" font-size="12" fill="#E2E8F0">/ws/stomp — Real-time WebSocket</text>
+        <rect x="74" y="236" width="648" height="190" rx="8" fill="#08111B" stroke="#1E3A5F"/>
+        <text x="96" y="268" font-family="monospace" font-size="13" fill="#7DD3FC">{</text>
+        <text x="116" y="294" font-family="monospace" font-size="13" fill="#F4C430">"status":</text>
+        <text x="200" y="294" font-family="monospace" font-size="13" fill="#A7F3D0">"200 OK",</text>
+        <text x="116" y="320" font-family="monospace" font-size="13" fill="#F4C430">"service":</text>
+        <text x="208" y="320" font-family="monospace" font-size="13" fill="#E2E8F0">"Chat API",</text>
+        <text x="116" y="346" font-family="monospace" font-size="13" fill="#F4C430">"security":</text>
+        <text x="216" y="346" font-family="monospace" font-size="13" fill="#E2E8F0">"Spring Security + JWT",</text>
+        <text x="116" y="372" font-family="monospace" font-size="13" fill="#F4C430">"view":</text>
+        <text x="184" y="372" font-family="monospace" font-size="13" fill="#7DD3FC">"Spring Security"</text>
+        <text x="96" y="400" font-family="monospace" font-size="13" fill="#7DD3FC">}</text>
+        
+  <rect x="44" y="472" width="712" height="36" rx="6" fill="#0F172A" opacity="0.88"/>
+  <text x="64" y="495" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Chat API — Spring Security</text>
+  <text x="736" y="495" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#F4C430" text-anchor="end">Spring Boot 3.5 · WebSocket</text>
+</svg>
