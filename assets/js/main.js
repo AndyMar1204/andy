@@ -24,7 +24,7 @@
   function setTheme(theme, persist) {
     root.setAttribute('data-theme', theme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#0c0d0f' : '#fafaf7');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#061735' : '#f7f9fc');
     if (themeBtn) {
       themeBtn.setAttribute('aria-pressed', String(theme === 'dark'));
       themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');

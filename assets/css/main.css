@@ -16,26 +16,25 @@
 
 /* 1. DESIGN TOKENS ------------------------------------------------------- */
 :root {
-  --bg: #fafaf7;
-  --bg-soft: #f2f1ec;
+  --bg: #061735;
+  --bg-soft: #0b2d6b;
   --surface: #ffffff;
-  --text: #121212;
-  --text-muted: #57574f;
-  --border: #e3e1d9;
-  --border-strong: #cfccc1;
+  --text: #ffffff;
+  --text-muted: #c8d3e6;
+  --border: rgba(255, 255, 255, 0.16);
+  --border-strong: rgba(255, 255, 255, 0.28);
 
-  /* Signature amber (from the yellow of the original site) */
-  --accent: #a35208;          /* text-safe amber on light (AA) */
-  --accent-fill: #f5a524;     /* fills: buttons, dots, highlights */
-  --on-accent: #141414;
-  --accent-soft: rgba(245, 165, 36, 0.14);
+  --accent: #ffd700;
+  --accent-fill: #00a8ff;
+  --on-accent: #061735;
+  --accent-soft: rgba(0, 168, 255, 0.16);
 
-  --shadow-sm: 0 1px 2px rgba(18, 18, 18, 0.06);
-  --shadow-md: 0 12px 32px -12px rgba(18, 18, 18, 0.18);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.18);
+  --shadow-md: 0 12px 32px -12px rgba(0, 0, 0, 0.45);
 
-  --font-display: 'Sora', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --font-display: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Roboto Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
   --container: 1200px;
   --radius-sm: 8px;
@@ -48,17 +47,38 @@
   color-scheme: light;
 }
 
-[data-theme='dark'] {
-  --bg: #0c0d0f;
-  --bg-soft: #111215;
-  --surface: #15161a;
-  --text: #ededea;
-  --text-muted: #a3a39c;
-  --border: #25272c;
-  --border-strong: #34373d;
+[data-theme='light'] {
+  --bg: #f7f9fc;
+  --bg-soft: #edf3fb;
+  --surface: #ffffff;
+  --text: #061735;
+  --text-muted: #506176;
+  --border: #dbe3ef;
+  --border-strong: #c3cede;
 
-  --accent: #f5a524;
-  --accent-soft: rgba(245, 165, 36, 0.12);
+  --accent: #0b2d6b;
+  --accent-fill: #00a8ff;
+  --on-accent: #061735;
+  --accent-soft: rgba(0, 168, 255, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(11, 45, 107, 0.08);
+  --shadow-md: 0 12px 32px -12px rgba(11, 45, 107, 0.22);
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #061735;
+  --bg-soft: #0b2d6b;
+  --surface: #0f315f;
+  --text: #ffffff;
+  --text-muted: #c8d3e6;
+  --border: rgba(255, 255, 255, 0.16);
+  --border-strong: rgba(255, 255, 255, 0.28);
+
+  --accent: #ffd700;
+  --accent-fill: #00a8ff;
+  --accent-soft: rgba(0, 168, 255, 0.16);
 
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 16px 40px -16px rgba(0, 0, 0, 0.7);
@@ -274,30 +294,15 @@ strong {
 }
 
 .brand-mark {
-  display: grid;
-  place-items: center;
+  display: block;
   width: 38px;
   height: 38px;
-  border-radius: 11px;
-  background: var(--text);
-  color: var(--bg);
-  font-size: 0.875rem;
-  font-weight: 700;
-  letter-spacing: 0;
+  background: url('../img/brand/logo-monogramme.svg') center / contain no-repeat;
+  border-radius: 50%;
   position: relative;
 }
 
-.brand-mark::after {
-  content: '';
-  position: absolute;
-  right: -3px;
-  bottom: -3px;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--accent-fill);
-  border: 2px solid var(--bg);
-}
+.brand-mark::after { display: none; }
 
 .main-nav ul {
   display: flex;

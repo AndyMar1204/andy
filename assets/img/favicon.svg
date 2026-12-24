@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#121212"/><text x="31" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#fafaf7">AJ</text><circle cx="52" cy="50" r="6" fill="#f5a524"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<title>Monogramme AJ — Andy Josué</title><desc>Monogramme géométrique bleu marine et bleu électrique avec accent doré.</desc>
+<rect width="1000" height="1000" fill="none"/>
+<path d="M180 720 L420 190 Q440 145 470 190 L690 720 L565 720 L430 390 L300 720 Z" fill="#0B2D6B"/>
+<path d="M590 220 H790 V600 Q790 790 600 790 Q500 790 430 720 L510 635 Q545 675 600 675 Q665 675 665 600 V325 H590 Z" fill="#00A8FF"/>
+<path d="M150 620 Q440 820 820 300" fill="none" stroke="#FFD700" stroke-width="34" stroke-linecap="round"/>
+<path d="M740 300 L840 270 L810 370" fill="none" stroke="#FFD700" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
